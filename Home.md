@@ -1,6 +1,6 @@
 # 6-DOF Arm 🦾🤖
 
-<img src="https://media.discordapp.net/attachments/772956476200583208/1142590528471449611/Arm_v3_2023-Aug-19_02-22-10PM-000_CustomizedView8979444222.png" alt="6-DOF Arm" width="827" height="662">
+<img src="https://media.discordapp.net/attachments/772956476200583208/1142590528471449611/Arm_v3_2023-Aug-19_02-22-10PM-000_CustomizedView8979444222.png" alt="6-DOF Arm" width="300" height="200">
 
 
 ## Introduction
