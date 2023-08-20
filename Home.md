@@ -75,4 +75,11 @@ In our main `.ino` file have an ISR (Interrupt Service Routine) `TIMER1_COMPA_ve
 
 ## Constraints
 
+**Mechanical Limitations**: The mechanical design of the arm imposed limitations on its reach and payload capacity. These constraints influenced the arm's overall dimensions and range of motion across the desk.
+
+**Accuracy Trade-offs**: Achieving a balance between speed and accuracy was challenging - so we had to strike the right balance to ensure that the arm can perform tasks efficiently while maintaining precision. More testing is to be done to ensure extra-accurate motion.
+
+**Cost Constraints**: The choice of materials, motors, sensors, and other components was influenced by budget limitations. This impacted the overall quality and performance of the arm, as higher-quality components might have been preferred but were restricted due to cost considerations.
+
+
 ## Future Plans
