@@ -15,11 +15,15 @@ Photos of us using it for high fives:
 ## Scope
 The scope of the 6DOF Arm project encompasses several key aspects implemented so far:
 
-**Hardware**: We engineered the robotic arm using NEMA 17 motors and TMC2099 drivers to ensure accurate and smooth movements. The choice of components allows for precise control and positioning while maximizing torque output.
-**Software**: To achieve seamless movements, we developed a multi-axis stepper motor control library that utilizes timer interrupts. This approach ensures that the arm moves efficiently and smoothly across all six degrees of freedom.
-**Kinematics**: We've also developed a forward and inverse kinematics library in Python to enable accurate positioning as best we can. This library is crucial for translating desired end-effector positions to motor movements.
-**PCB Design**: Custom designed a 4-layer PCB using Altium, which integrates the TMC2099 drivers, ATMEGA328 microcontroller, power management linear regulators, and a CH340G USB to Serial chip. This integration streamlines the control and communication components of the arm.
-**Gear Ratio**: Innovated custom gears designed to operate with a 51:1 gear ratio. We fine-tuned this choice which optimizes the arm's performance, effectively balancing speed and torque for enhanced functionality.
+** Hardware **: We engineered the robotic arm using NEMA 17 motors and TMC2099 drivers to ensure accurate and smooth movements. The choice of components allows for precise control and positioning while maximizing torque output.
+
+** Software **: To achieve seamless movements, we developed a multi-axis stepper motor control library that utilizes timer interrupts. This approach ensures that the arm moves efficiently and smoothly across all six degrees of freedom.
+
+** Kinematics **: We've also developed a forward and inverse kinematics library in Python to enable accurate positioning as best we can. This library is crucial for translating desired end-effector positions to motor movements.
+
+** PCB Design **: Custom designed a 4-layer PCB using Altium, which integrates the TMC2099 drivers, ATMEGA328 microcontroller, power management linear regulators, and a CH340G USB to Serial chip. This integration streamlines the control and communication components of the arm.
+
+** Gear Ratio **: Innovated custom gears designed to operate with a 51:1 gear ratio. We fine-tuned this choice which optimizes the arm's performance, effectively balancing speed and torque for enhanced functionality.
 
 ## Hardware (in-depth)
 
