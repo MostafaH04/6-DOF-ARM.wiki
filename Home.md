@@ -7,6 +7,9 @@ Welcome to the 6-DOF Robot Arm project! We've developed a 6 Degree of Freedom (D
 
 Yes, we're that lazy. We don't want to reach for the switch to turn off the lights. We don't want to unplug our phones from charging. And most importantly, we're lonely enough to need a robotic arm to high-five 🙌
 
+Live footage of us using it for high fives:
+
+
 ## Scope
 
 ## Constraints
