@@ -1,16 +1,16 @@
 # 6-DOF Arm 🦾🤖
 
-![](https://github.com/MostafaH04/6-DOF-ARM/blob/main/wiki-artifacts/Render_GIF.gif)
+![](https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/Render_GIF.gif)
 
 ## Introduction
 Welcome to our 6-DOF Robot Arm project! We're developing a 6 Degree of Freedom (DOF) robotic arm using NEMA 17 motors and TMC2099 drivers. The primary goal of this project is to create a versatile desktop helper arm that can assist in various tasks.
 
 Yes, we're that lazy. We don't want to reach for the switch to turn off the lights. We don't want to unplug our phones from charging. And most importantly, we're lonely enough to need a robotic arm to high-five 🙌
 
-Photos of us using it for high fives:
+Photos of us using our prototype model for high fives:
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/wiki-artifacts/6DOF%20-%20High%20Five%201.jpg" alt="GIF Example" width="30%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/wiki-artifacts/6DOF%20-%20High%20Five%202.jpg" alt="GIF Example" width="30%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%201.jpg" alt="GIF Example" width="30%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%202.jpg" alt="GIF Example" width="30%" height="auto">
 
 ## Scope
 The scope of the 6DOF Arm project encompasses several key aspects implemented so far:
