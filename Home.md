@@ -9,8 +9,8 @@ Yes, we're that lazy. We don't want to reach for the switch to turn off the ligh
 
 Photos of us using our prototype model for high fives:
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%201.jpg" alt="GIF Example" width="50%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%202.jpg" alt="GIF Example" width="50%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%201.jpg" alt="GIF Example" width="49%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%202.jpg" alt="GIF Example" width="49%" height="auto">
 
 ## Scope
 The scope of the 6DOF Arm project encompasses several key aspects implemented so far:
