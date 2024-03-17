@@ -15,19 +15,19 @@ Brainstorm initial concepts and develop basic control for all 6 motors.
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_2.png" width="80%" height="auto">
 
 ### End-effector design:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_1.png" width="60%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_1.png" width="50%" height="auto">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_4.png" width="60%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_4.png" width="50%" height="auto">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_3.png" width="60%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_3.png" width="50%" height="auto">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_2.png" width="60%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_2.png" width="50%" height="auto">
 
 ### Gearboxes:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_exploded.JPG" width="1065" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_exploded.JPG" width="50%" height="auto">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_1.PNG" width="500" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_2.PNG" width="562" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_1.PNG" width="50%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_2.PNG" width="50%" height="auto">
 
 ### Motor Control Code (our initial speculation):
 ```c++
