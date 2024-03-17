@@ -11,8 +11,8 @@ Brainstorm initial concepts and develop basic control for all 6 motors.
 * Speculated that excessive current might be sent into drivers, leading to concerns about driver safety and reliability.
 
 ### CAD:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_1.PNG" width="auto" height="350">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_2.png" width="auto" height="350">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_1.PNG" width="80%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_2.png" width="80%" height="auto">
 
 ### End-effector design:
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_1.png" width="auto" height="400">
