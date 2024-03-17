@@ -1,7 +1,5 @@
 # 6-DOF Arm 🦾🤖
 
-![](https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/Render_GIF.gif)
-
 ## Introduction
 Welcome to our 6-DOF Robot Arm project! We're developing a 6 Degree of Freedom (DOF) robotic arm using NEMA 17 motors and TMC2099 drivers. The primary goal of this project is to create a versatile desktop helper arm that can assist in various tasks.
 
