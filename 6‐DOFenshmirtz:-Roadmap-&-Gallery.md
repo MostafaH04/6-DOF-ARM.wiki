@@ -210,12 +210,12 @@ Perform rigorous testing to validate the redesigned system and components via si
 ### PyBullet Simulations:
 Check out our simulation branch [here](https://github.com/MostafaH04/6-DOF-ARM/tree/simulation).
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_1.PNG" width="auto" height="500">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_2.PNG" width="auto" height="500">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_1.PNG" width="auto" height="350">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_2.PNG" width="auto" height="350">
 
 ### Gearboxes:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_1.JPG" width="auto" height="700">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_2.JPG" width="auto" height="700">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_1.JPG" width="auto" height="500">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_2.JPG" width="auto" height="500">
 
 ### UART code:
 
