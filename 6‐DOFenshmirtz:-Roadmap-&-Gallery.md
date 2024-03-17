@@ -19,8 +19,13 @@ Brainstorm initial concepts and develop basic control for all 6 motors.
 ### CAD Models:
 
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old.png" width="100%" height="auto">
-
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old2.png" width="50%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old2.png" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm2.png" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm3.png" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm4.png" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/prog1.jpg" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/urdf.png" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-1.jpg" width="10%" height="auto">
 
 
 ### Motor Control Code (our initial speculation):
