@@ -112,9 +112,9 @@ Reassess our approach completely, and identify areas for improvement to implemen
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/schematic_ftdi.png" width="100%" height="auto">
 
 ### CAD Brainstorms:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_1.png" width="auto" height="700">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_2.png" width="auto" height="700">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_3.PNG" width="auto" height="700">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_1.png" width="auto" height="500">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_2.png" width="auto" height="500">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_3.PNG" width="auto" height="500">
 
 ### Forward & Inverse Kinematics Testing:
 `test_forward.py`
