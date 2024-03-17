@@ -34,7 +34,6 @@ Innovated custom gears designed to operate with a **51:1** gear ratio. We fine-t
 ***
 
 ## Hardware (in-depth)
-TODO
 
 ***
 
