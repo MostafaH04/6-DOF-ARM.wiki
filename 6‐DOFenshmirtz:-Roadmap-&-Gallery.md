@@ -90,11 +90,11 @@ Reassess our approach completely, and identify areas for improvement to implemen
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb.png" width="45%" height="auto">
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb2.png" width="54%" height="auto">
 
-### PCB Schematic:
+### Motor Driver Schematic:
 
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb3.png" width="100%" height="auto">
 
-### FTDI Schematic:
+### Buck Convertor Schematic:
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/ftdi.png" width="100%" height="auto">
 
 ### CAD Brainstorms:
