@@ -204,8 +204,8 @@ Perform rigorous testing to validate the redesigned system and components via si
 * Implemented UART communication via the serial port for reliable data transfer between components.
 
 ### Final CAD:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_color.png" width="auto" height="400">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/unreal_2.png" width="auto" height="400">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_color.png" width="auto" height="300">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/unreal_2.png" width="auto" height="300">
 
 ### PyBullet Simulations:
 Check out our simulation branch [here](https://github.com/MostafaH04/6-DOF-ARM/tree/simulation).
