@@ -98,8 +98,8 @@ Reassess our approach completely, and identify areas for improvement to implemen
 
 ### Custom PCB Design:
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_1.png" width="auto" height="400">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_2.png" width="auto" height="400">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_1.png" width="100%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_2.png" width="100%" height="auto">
 
 ### PCB Schematic:
 
