@@ -12,20 +12,24 @@ Photos of us using our prototype model for high fives:
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%201.jpg" alt="GIF Example" width="49%" height="auto">
 <img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-%20High%20Five%202.jpg" alt="GIF Example" width="49%" height="auto">
 
-## Scope
-The scope of the 6DOF Arm project encompasses several key aspects implemented so far:
+## What we've accomplished
 
-**Hardware**: We engineered the robotic arm using NEMA 17 motors and TMC2099 drivers to ensure accurate and smooth movements. The choice of components allows for precise control and positioning while maximizing torque output.
+### **Hardware**:
+We've engineered the robotic arm using NEMA 17 motors and TMC2099 drivers to ensure accurate and smooth movements. The choice of components allows for precise control and positioning while maximizing torque output.
 
-**Software**: To achieve seamless movements, we developed a multi-axis stepper motor control library that utilizes timer interrupts. This approach ensures that the arm moves efficiently and smoothly across all six degrees of freedom.
+### **Software **: 
+To achieve seamless movements, we developed a multi-axis stepper motor control library that utilizes timer interrupts & motors are scheduled using a heap implementation. This approach ensures that the arm moves efficiently and smoothly across all six degrees of freedom with minimal latency.
 
-**Kinematics**: We've also developed a forward and inverse kinematics library in Python to enable accurate positioning as best we can. This library is crucial for translating desired end-effector positions to motor movements.
+### **Robot Kinematics**: 
+We've also developed a custom forward and inverse kinematics library in Python **entirely from scratch** to enable accurate positioning as best we can. This library is crucial for translating desired end-effector positions to motor movements. All functions in this library were designed using the [Modern Robotics course](https://modernrobotics.northwestern.edu/nu-gm-book-resource/) lecture notes & videos as a reference.
 
-**PCB Design**: Custom designed a 4-layer PCB using Altium, which integrates the TMC2099 drivers, ATMEGA328 microcontroller, power management buck convertors, and an FTDI chip to handle USB to Serial. This integration streamlines the control and communication components of the arm.
+### **PCB Design**: 
+The customization extends further - as we've designed a 4-layer PCB using Altium, which integrates the TMC2099 drivers, ATMEGA328 microcontroller, power management buck converters, and an FTDI chip to handle USB to Serial. This integration streamlines both the control and communication components of the arm.
 
-**Gear Ratio**: Innovated custom gears designed to operate with a 51:1 gear ratio. We fine-tuned this choice which optimizes the arm's performance, effectively balancing speed and torque for enhanced functionality.
+**Gear Ratio**: Innovated custom gears designed to operate with a 51:1 gear ratio. We fine-tuned this choice, optimizing the arm's performance, and effectively balancing speed and torque for enhanced functionality.
 
 ## Hardware (in-depth)
+TODO
 
 ## Software (in-depth)
 Let's dive into the details of how we implemented the software to control our 6DOF arm.
