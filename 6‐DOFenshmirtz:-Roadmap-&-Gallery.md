@@ -1,7 +1,9 @@
 # 6-DOF Arm Roadmap & History 🗺️
 This document outlines the phases and progress made in the development of the 6DOF arm project.
 
-# TODO: Add images from `artifacts/`
+# TODO: Add images from `artifacts/` into
+- old_irl (initial testing)
+- old_cad (sketches, etc...)
 
 ## Phase 1 - Brainstorm 🧠
 ### Objective: 
@@ -12,11 +14,16 @@ Brainstorm initial concepts and develop basic control for all 6 motors.
 * Developed code to control all 6 motors simultaneously for basic movement and testing.
 * Speculated that excessive current might be sent into drivers, leading to concerns about driver safety and reliability.
 
-Sketches:
+### Sketches:
 
-CAD Models & Gear Ratios:
+### CAD Models:
 
-Motor Control Code (our initial speculation):
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old.png" width="100%" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old2.png" width="50%" height="auto">
+
+
+### Motor Control Code (our initial speculation):
 ```c++
 #include <Stepper.h>
 
@@ -55,11 +62,13 @@ Conduct initial testing to evaluate the functionality of the 6DOF arm.
 * Refined MotorHeap implementation, ISR & Timer Interrupts.
 * Conducted small tests with the implemented code and hardware.
 
-CAD Models:
+### CAD Models:
 
-Schematics:
+### Schematic:
 
-Testing Images & Videos:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/sch1.png" width="100%" height="auto">
+
+### Testing Images & Videos:
 
 ### Result: 
 Drivers malfunctioned due to the high current load, highlighting the need for better current management.
@@ -76,13 +85,91 @@ Reassess our approach completely, and identify areas for improvement to implemen
 * Implemented a kinematics library from scratch, and included testing and validation steps of forward and inverse kinematics algorithms to ensure accurate arm positioning.
 * Integrated the AccelStepper library to mitigate current-related risks and improve motor control precision.
 
-New Custom PCB Design:
+### Custom PCB Design:
 
-CAD Brainstorms:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb.png" width="45%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb2.png" width="54%" height="auto">
 
-Forward & Inverse Kinematics Testing:
+### PCB Schematic:
 
-AccelStepper Library Integration:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb3.png" width="100%" height="auto">
+
+### FTDI Schematic:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/ftdi.png" width="100%" height="auto">
+
+### CAD Brainstorms:
+
+### Forward & Inverse Kinematics Testing:
+`test_forward.py`
+```python
+import kinematics
+import math
+
+kin = kinematics.Kinematics(3)
+mat = kinematics.MatrixUtils()
+
+kin.add_joint_axis([0, ... 1])
+...
+kin.add_joint_axis([0, ... -0.1])
+
+kin.add_initial_end_effector_pose([[-1, 0,  0, 0],
+                                  [0, 1,  0, 6],
+                                  [0, 0, -1, 2],
+                                  [0, 0,  0, 1]])
+
+joint_angles = [math.pi/2.0, ..., math.pi]
+transform = kin.forward(joint_angles)
+
+mat.print_matrix([transform], 4, 4, "Joint angles")
+```
+
+`test_inverse.py`
+```python
+import kinematics
+import math
+
+DOF = 6
+kin = kinematics.Kinematics(3)
+mat = kinematics.MatrixUtils()
+
+kin.add_joint_axis([0, ... 1])
+...
+kin.add_joint_axis([0, ... -1])
+
+kin.add_initial_end_effector_pose([[-1, 0, 0, 0],
+                                    [0, 1, 0, 6],
+                                    [0, 0, -1, 2],
+                                    [0, 0, 0, 1]])
+desired_transform = [
+    [0, 1, 0, -5],
+    [1, 0, 0, 4],
+    [0, 0, -1, 1.69],
+    [0, 0, 0, 1]
+]
+
+joint_angles_0 = [1, ... math.pi]
+joint_angles = kin.inverse(desired_transform, ... joint_angles_0, ...)
+
+mat.print_matrix([joint_angles], 1, DOF, "Joint angles")
+```
+
+### AccelStepper Library Integration:
+```c++
+#include <AccelStepper.h>
+#include <MultiStepper.h>
+
+AccelStepper stepper1(AccelStepper::DRIVER, STEPPER1_STEP_PIN, STEPPER1_DIR_PIN);
+...
+AccelStepper stepper6(AccelStepper::DRIVER, STEPPER6_STEP_PIN, STEPPER6_DIR_PIN);
+
+steppers.addStepper(stepper1);
+... 
+steppers.addStepper(stepper6);
+
+...
+steppers.moveTo(positions.getPositions());
+
+```
 
 ### Result: 
 Unit tests of AccelStepper integration are successful, move on to rigorous testing of kinematics, and find a way to integrate a Python package into Arduino.
@@ -99,9 +186,9 @@ Perform rigorous testing to validate the redesigned system and components via si
 * Developed final CAD models based on feedback and testing results, ensuring optimal design and functionality.
 * Implemented UART communication via the serial port for reliable data transfer between components.
 
-Final CAD Model:
+### Final CAD Model:
 
-UART code:
+### UART code:
 
 `control.py`
 ```python
@@ -136,4 +223,5 @@ Simulation works as intended for Forward & Inverse Kinematics, sample UART code 
 Achieved a stable and functional 6DOF arm, meeting our project requirements and objectives :)
 Please refer [here](https://github.com/MostafaH04/6-DOF-ARM/wiki/6%E2%80%90DOFenshmirtz:-Functionality) for a comprehensive guide to how our arm works.
 
-Final Assembled Model:
+### Final Assembled Model:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/asm.png" width="100%" height="auto">
