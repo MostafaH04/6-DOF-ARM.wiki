@@ -1,10 +1,6 @@
 # 6-DOF Arm Roadmap & History 🗺️
 This document outlines the phases and progress made in the development of the 6DOF arm project.
 
-# TODO: Add images from `artifacts/` into
-- old_irl (initial testing)
-- old_cad (sketches, etc...)
-
 ## Phase 1 - Brainstorm 🧠
 ### Objective: 
 Brainstorm initial concepts and develop basic control for all 6 motors.
@@ -14,19 +10,22 @@ Brainstorm initial concepts and develop basic control for all 6 motors.
 * Developed code to control all 6 motors simultaneously for basic movement and testing.
 * Speculated that excessive current might be sent into drivers, leading to concerns about driver safety and reliability.
 
-### Sketches:
+### CAD:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_1.PNG" width="auto" height="350">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/claw_2.png" width="auto" height="350">
 
-### CAD Models:
+### End-effector design:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_1.png" width="auto" height="400">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_4.png" width="auto" height="400">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old.png" width="100%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/prog_old2.png" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm2.png" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm3.png" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm4.png" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/prog1.jpg" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/urdf.png" width="10%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/6DOF%20-1.jpg" width="10%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_3.png" width="auto" height="451">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/grip_2.png" width="auto" height="451">
 
+### Gearboxes:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_exploded.JPG" width="1065" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_1.PNG" width="500" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_cad/gear_2.PNG" width="562" height="auto">
 
 ### Motor Control Code (our initial speculation):
 ```c++
@@ -53,7 +52,7 @@ void loop() {
 
 
 ### Result: 
-Refine CAD models, and gear ratios and move onto creating a schematic.
+Refine CAD models, and gear ratios; 3D print them, and move on to creating a schematic.
 
 ***
 
@@ -67,13 +66,18 @@ Conduct initial testing to evaluate the functionality of the 6DOF arm.
 * Refined MotorHeap implementation, ISR & Timer Interrupts.
 * Conducted small tests with the implemented code and hardware.
 
-### CAD Models:
+### Fully Assembled Model:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/assembled_2.JPG" width="49%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/assembled_3.JPG" width="49%" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/assembled_5.JPG" width="49%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/assembled_6.JPG" width="49%" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/old_irl/assembled_4.PNG" width="99%" height="auto">
 
 ### Schematic:
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/sch1.png" width="100%" height="auto">
-
-### Testing Images & Videos:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/schematic_1.png" width="100%" height="auto">
 
 ### Result: 
 Drivers malfunctioned due to the high current load, highlighting the need for better current management.
@@ -92,17 +96,23 @@ Reassess our approach completely, and identify areas for improvement to implemen
 
 ### Custom PCB Design:
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb.png" width="45%" height="auto">
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb2.png" width="54%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_1.png" width="auto" height="400">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_2.png" width="auto" height="400">
+
+### PCB Schematic:
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb_schematic.png" width="100%" height="auto">
 
 ### Motor Driver Schematic:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/schematic_driver.png" width="100%" height="auto">
 
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/pcb3.png" width="100%" height="auto">
-
-### Buck Convertor Schematic:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/ftdi.png" width="100%" height="auto">
+### FTDI Schematic:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/altium/schematic_ftdi.png" width="100%" height="auto">
 
 ### CAD Brainstorms:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_1.png" width="auto" height="700">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_2.png" width="auto" height="700">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_3.PNG" width="auto" height="700">
 
 ### Forward & Inverse Kinematics Testing:
 `test_forward.py`
@@ -191,7 +201,19 @@ Perform rigorous testing to validate the redesigned system and components via si
 * Developed final CAD models based on feedback and testing results, ensuring optimal design and functionality.
 * Implemented UART communication via the serial port for reliable data transfer between components.
 
-### Final CAD Model:
+### Final CAD:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/asm_color.png" width="auto" height="400">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/unreal_2.png" width="auto" height="400">
+
+### PyBullet Simulations:
+Check out our simulation branch [here](https://github.com/MostafaH04/6-DOF-ARM/tree/simulation).
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_1.PNG" width="auto" height="500">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_cad/pybullet_2.PNG" width="auto" height="500">
+
+### Gearboxes:
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_1.JPG" width="auto" height="700">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/gear_2.JPG" width="auto" height="700">
 
 ### UART code:
 
@@ -229,4 +251,14 @@ Achieved a stable and functional 6DOF arm, meeting our project requirements and 
 Please refer [here](https://github.com/MostafaH04/6-DOF-ARM/wiki/6%E2%80%90DOFenshmirtz:-Functionality) for a comprehensive guide to how our arm works.
 
 ### Final Assembled Model:
-<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/asm.png" width="100%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/assembled_3.JPG" width="49%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/assembled_1.JPG" width="49%" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/assembled_2.JPG" width="49%" height="auto">
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/assembled_4.JPG" width="49%" height="auto">
+
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/new_irl/assembled_5.JPG" width="98%" height="auto">
+
+## ...and that's all :)
+<img src="https://github.com/MostafaH04/6-DOF-ARM/blob/main/artifacts/other/meme.png" width="40%" height="auto">
+
